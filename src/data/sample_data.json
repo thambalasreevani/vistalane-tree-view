@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.0",
+  "root": {
+    "id": "root",
+    "label": "Total",
+    "value": 1646,
+    "children": [
+      {
+        "id": "a",
+        "label": "Group A",
+        "value": 455,
+        "children": [
+          {
+            "id": "a1",
+            "label": "Section A1",
+            "value": 245,
+            "children": [
+              {
+                "id": "a1-1",
+                "label": "Item A1-1",
+                "value": 120,
+                "children": []
+              },
+              {
+                "id": "a1-2",
+                "label": "Item A1-2",
+                "value": 80,
+                "children": []
+              },
+              {
+                "id": "a1-3",
+                "label": "Item A1-3",
+                "value": 45,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "a2",
+            "label": "Section A2",
+            "value": 115,
+            "children": [
+              {
+                "id": "a2-1",
+                "label": "Subsection A2-1",
+                "value": 55,
+                "children": [
+                  {
+                    "id": "a2-1-1",
+                    "label": "Item A2-1-1",
+                    "value": 30,
+                    "children": []
+                  },
+                  {
+                    "id": "a2-1-2",
+                    "label": "Item A2-1-2",
+                    "value": 25,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "a2-2",
+                "label": "Item A2-2",
+                "value": 60,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "a3",
+            "label": "Item A3",
+            "value": 95,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Group B",
+        "value": 706,
+        "children": [
+          {
+            "id": "b1",
+            "label": "Section B1",
+            "value": 486,
+            "children": [
+              {
+                "id": "b1-1",
+                "label": "Item B1-1",
+                "value": 90,
+                "children": []
+              },
+              {
+                "id": "b1-2",
+                "label": "Item B1-2",
+                "value": 75,
+                "children": []
+              },
+              {
+                "id": "b1-3",
+                "label": "Item B1-3",
+                "value": 60,
+                "children": []
+              },
+              {
+                "id": "b1-4",
+                "label": "Item B1-4",
+                "value": 52,
+                "children": []
+              },
+              {
+                "id": "b1-5",
+                "label": "Item B1-5",
+                "value": 44,
+                "children": []
+              },
+              {
+                "id": "b1-6",
+                "label": "Item B1-6",
+                "value": 38,
+                "children": []
+              },
+              {
+                "id": "b1-7",
+                "label": "Item B1-7",
+                "value": 31,
+                "children": []
+              },
+              {
+                "id": "b1-8",
+                "label": "Item B1-8",
+                "value": 27,
+                "children": []
+              },
+              {
+                "id": "b1-9",
+                "label": "Item B1-9",
+                "value": 22,
+                "children": []
+              },
+              {
+                "id": "b1-10",
+                "label": "Item B1-10",
+                "value": 18,
+                "children": []
+              },
+              {
+                "id": "b1-11",
+                "label": "Item B1-11",
+                "value": 12,
+                "children": []
+              },
+              {
+                "id": "b1-12",
+                "label": "Item B1-12",
+                "value": 9,
+                "children": []
+              },
+              {
+                "id": "b1-13",
+                "label": "Item B1-13",
+                "value": 5,
+                "children": []
+              },
+              {
+                "id": "b1-14",
+                "label": "Item B1-14",
+                "value": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "b2",
+            "label": "Section B2",
+            "value": 220,
+            "children": [
+              {
+                "id": "b2-1",
+                "label": "Item B2-1",
+                "value": 150,
+                "children": []
+              },
+              {
+                "id": "b2-2",
+                "label": "Item B2-2 (a deliberately long label to test truncation and wrapping in the tree and chart)",
+                "value": 70,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Group C",
+        "value": 415,
+        "children": [
+          {
+            "id": "c1",
+            "label": "Section C1",
+            "value": 215,
+            "children": [
+              {
+                "id": "c1-1",
+                "label": "Élément C1-1",
+                "value": 110,
+                "children": []
+              },
+              {
+                "id": "c1-2",
+                "label": "项目 C1-2",
+                "value": 65,
+                "children": []
+              },
+              {
+                "id": "c1-3",
+                "label": "Item C1-3 & <special> \"chars\"",
+                "value": 40,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "label": "Item C2",
+            "value": 200,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": "Group D",
+        "value": 15,
+        "children": [
+          {
+            "id": "d1",
+            "label": "Item D1",
+            "value": 0,
+            "children": []
+          },
+          {
+            "id": "d2",
+            "label": "Item D2",
+            "value": 15,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "e",
+        "label": "Group E (single child)",
+        "value": 55,
+        "children": [
+          {
+            "id": "e1",
+            "label": "Section E1",
+            "value": 55,
+            "children": [
+              {
+                "id": "e1-1",
+                "label": "Item E1-1",
+                "value": 55,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

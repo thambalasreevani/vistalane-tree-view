@@ -1,0 +1,107 @@
+.treeScroll {
+  overflow: auto;
+  border: 1px solid #d8dee9;
+  border-radius: 8px;
+  background: #ffffff;
+  font-family: inherit;
+}
+
+.treeRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+  padding-right: 8px;
+  cursor: default;
+  border-left: 2px solid transparent;
+  transition: background-color 120ms ease;
+}
+
+.treeRow:hover {
+  background: #f2f6fc;
+}
+
+.treeRowParent {
+  cursor: pointer;
+}
+
+.treeRowSelected {
+  background: #dceafd !important;
+  border-left-color: #2563eb;
+}
+
+.treeRowDimmed {
+  opacity: 0.55;
+}
+
+.treeToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: transparent;
+  color: #4b5563;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0;
+}
+
+.treeToggle:hover {
+  background: #e5edf8;
+}
+
+.treeToggleOpen {
+  transform: rotate(90deg);
+}
+
+.treeToggle svg {
+  transition: transform 120ms ease;
+}
+
+.treeLeafDot {
+  width: 6px;
+  height: 6px;
+  margin: 0 7px;
+  border-radius: 50%;
+  background: #9ca3af;
+  flex-shrink: 0;
+}
+
+.treeLabel {
+  font-size: 14px;
+  color: #1f2937;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.treeRow:focus-visible,
+.treeRow.treeRowSelected:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: -2px;
+}
+
+.treeValue {
+  margin-left: auto;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: #6b7280;
+  padding-left: 12px;
+  flex-shrink: 0;
+}
+
+.treeRowSelected .treeValue {
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+.treeEmpty {
+  padding: 24px;
+  color: #6b7280;
+  border: 1px dashed #d8dee9;
+  border-radius: 8px;
+  text-align: center;
+  background: #fafafa;
+}
